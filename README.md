@@ -122,7 +122,7 @@
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
 | **RealTime AI Cam** | Aug 2025 | **2,145** | 1,418 | 727 | 16 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **533** | 419 | 114 | 30 | ★ 3.7 (3) |
+| **RealTime Space** | Jul 2026 | **533** | 419 | 114 | 30 | ★ 4.0 (4) |
 | **Song Forge** | Jul 2026 | **456** | 215 | 241 | 3 | – |
 | **Brainforest** | Jul 2026 | **104** | 92 | 12 | 0 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **17** | 9 | 8 | 0 | – |
