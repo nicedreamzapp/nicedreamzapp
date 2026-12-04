@@ -141,7 +141,7 @@
 
 **Claude Code Local is the brain** · The brain without a cloud.
 
-**The Cemani robot is the first body** · A 1 kW autonomous tank robot you text from your phone: vision on a Jetson, dual PTZ cameras, 3D LIDAR, and it pulls a cart of firewood.
+**The Cemani robot is the first body** · A 1 kW autonomous farm robot you text from your phone: vision on a Jetson, dual PTZ cameras, 3D LIDAR, and it pulls a cart of firewood.
 
 🧩 **One system, three machines** · M5 Max MacBook Pro · 128 GB for heavy compute, an M4 Pro Mac mini · 64 GB that never sleeps (131 background jobs: watchers, servers, tunnels), and a Contabo VPS as the public gateway.
 
