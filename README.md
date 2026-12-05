@@ -107,7 +107,7 @@
 > 📱 **Every app, both stores.** All 5 are live on the App Store and Google Play. Private by default, pay once (or nothing), no subscriptions. Android source ships in each repo's android/ folder.
 
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,323 downloads** so far (2,181 App Store, 1,142 Google Play), 54 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,338 downloads** so far (2,181 App Store, 1,157 Google Play), 54 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 🍎 **App Store:** [Song Forge](https://apps.apple.com/us/app/id6788616929) · [RealTime AI Cam](https://apps.apple.com/us/app/id6751230739) · [RealTime Space](https://apps.apple.com/us/app/id6788646103) · [Brainforest](https://apps.apple.com/us/app/id6788301765) · [Hive Strike](https://apps.apple.com/us/app/id6808332314)<br>
 🤖 **Google Play:** [Song Forge](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) · [RealTime AI Cam](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [RealTime Space](https://play.google.com/store/apps/details?id=com.nicedreamz.realtimespace) · [Brainforest](https://play.google.com/store/apps/details?id=com.brainforest.app) · [Hive Strike](https://play.google.com/store/apps/details?id=com.nicedreamz.hivestrike)
@@ -119,12 +119,12 @@
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,182** | 1,435 | 747 | 27 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **554** | 427 | 127 | 21 | ★ 4.0 (4) |
+| **RealTime AI Cam** | Aug 2025 | **2,195** | 1,435 | 760 | 27 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **556** | 427 | 129 | 21 | ★ 4.0 (4) |
 | **Song Forge** | Jul 2026 | **464** | 217 | 247 | 5 | – |
 | **Brainforest** | Jul 2026 | **105** | 92 | 13 | 0 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 1 | – |
-| **Total** | | **3,323** | **2,181** | **1,142** | **54** | |
+| **Total** | | **3,338** | **2,181** | **1,157** | **54** | |
 
 **New iPhone downloads per week, last 8 weeks:** 75 → 40 → 51 → 56 → 72 → 67 → 40 → 54 (+14 vs the week before).
 <!--APP-STATS:END-->
