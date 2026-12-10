@@ -94,7 +94,7 @@
 
 🔨 **[mlx-contributions](https://github.com/nicedreamzapp/mlx-contributions)** · My pull request 2856 to Apple's MLX vision library was merged.
 
-🔗 [claude-code-local](https://github.com/nicedreamzapp/claude-code-local): **<!--CCL:START-->3,600+ stars, 657 forks<!--CCL:END-->** · [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) · [Browser Broker](https://github.com/nicedreamzapp/browser-broker) · [Browser Agent](https://github.com/nicedreamzapp/browser-agent) (▶ [56-second demo](https://youtu.be/SIuMNa2k6Wc)) · [NarrateClaude + Ohm](https://github.com/nicedreamzapp/NarrateClaude) · [nemotron-omni-mlx](https://github.com/nicedreamzapp/nemotron-omni-mlx) · [MLX pull request](https://github.com/ml-explore/mlx-lm/pull/1710) · [@zcbenz](https://github.com/zcbenz) · [Agent-12](https://nicedreamzapp.github.io/agent12/) · [@galashko](https://github.com/galashko) · [lfm-tool-calls](https://github.com/nicedreamzapp/lfm-tool-calls) · [Trinidad Head](https://github.com/nicedreamzapp/trinidad-head)
+🔗 [claude-code-local](https://github.com/nicedreamzapp/claude-code-local): **<!--CCL:START-->3,600+ stars, 658 forks<!--CCL:END-->** · [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) · [Browser Broker](https://github.com/nicedreamzapp/browser-broker) · [Browser Agent](https://github.com/nicedreamzapp/browser-agent) (▶ [56-second demo](https://youtu.be/SIuMNa2k6Wc)) · [NarrateClaude + Ohm](https://github.com/nicedreamzapp/NarrateClaude) · [nemotron-omni-mlx](https://github.com/nicedreamzapp/nemotron-omni-mlx) · [MLX pull request](https://github.com/ml-explore/mlx-lm/pull/1710) · [@zcbenz](https://github.com/zcbenz) · [Agent-12](https://nicedreamzapp.github.io/agent12/) · [@galashko](https://github.com/galashko) · [lfm-tool-calls](https://github.com/nicedreamzapp/lfm-tool-calls) · [Trinidad Head](https://github.com/nicedreamzapp/trinidad-head)
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/de7f4de3997581ccedb2aa676ccf65219aeab9dc/assets/profile/rows/s04-rule.svg" width="100%" alt="">
 
@@ -107,7 +107,7 @@
 > 📱 **Every app, both stores.** All 5 are live on the App Store and Google Play. Private by default, pay once (or nothing), no subscriptions. Android source ships in each repo's android/ folder.
 
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,396 downloads** so far (2,211 App Store, 1,185 Google Play), 50 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,416 downloads** so far (2,221 App Store, 1,195 Google Play), 54 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 🍎 **App Store:** [Song Forge](https://apps.apple.com/us/app/id6788616929) · [RealTime AI Cam](https://apps.apple.com/us/app/id6751230739) · [RealTime Space](https://apps.apple.com/us/app/id6788646103) · [Brainforest](https://apps.apple.com/us/app/id6788301765) · [Hive Strike](https://apps.apple.com/us/app/id6808332314)<br>
 🤖 **Google Play:** [Song Forge](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) · [RealTime AI Cam](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [RealTime Space](https://play.google.com/store/apps/details?id=com.nicedreamz.realtimespace) · [Brainforest](https://play.google.com/store/apps/details?id=com.brainforest.app) · [Hive Strike](https://play.google.com/store/apps/details?id=com.nicedreamz.hivestrike)
@@ -115,18 +115,18 @@
 <a id="app-stats"></a>
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 8, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Dec 9, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,220** | 1,448 | 772 | 25 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **583** | 440 | 143 | 19 | ★ 4.0 (4) |
-| **Song Forge** | Jul 2026 | **470** | 221 | 249 | 5 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,236** | 1,455 | 781 | 29 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **586** | 443 | 143 | 20 | ★ 4.0 (4) |
+| **Song Forge** | Jul 2026 | **471** | 221 | 250 | 4 | – |
 | **Brainforest** | Jul 2026 | **105** | 92 | 13 | 0 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 1 | – |
-| **Total** | | **3,396** | **2,211** | **1,185** | **50** | |
+| **Total** | | **3,416** | **2,221** | **1,195** | **54** | |
 
-**New iPhone downloads per week, last 8 weeks:** 49 → 51 → 49 → 71 → 65 → 46 → 52 → 50 (-2 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 43 → 54 → 51 → 69 → 69 → 44 → 51 → 54 (+3 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/de7f4de3997581ccedb2aa676ccf65219aeab9dc/assets/profile/rows/s05-rule.svg" width="100%" alt="">
