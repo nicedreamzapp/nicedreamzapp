@@ -77,6 +77,8 @@
 
 🍎 **Upstream in Apple's MLX** · Muse Glimmer (Meta) text model support merged into ml-explore/mlx-lm (+302 lines). Thanks to @zcbenz for the review and merge.
 
+💧 **Featured in Liquid AI's cookbook** · [lfm-tool-calls](https://github.com/nicedreamzapp/lfm-tool-calls) reads every LFM tool-call format (Pythonic, JSON, XML) and returns standard OpenAI tool calls. Liquid AI added it to the Community Projects in their [official cookbook](https://github.com/Liquid4All/cookbook).
+
 🖥️ **Trinidad Head** · My own terminal for Windows and Mac: glass windows with a neon glow, a different color for every window, your own questions easy to spot in an AI chat.
 
 
