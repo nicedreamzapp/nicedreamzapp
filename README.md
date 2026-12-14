@@ -107,7 +107,7 @@
 > 📱 **Every app, both stores.** All 5 are live on the App Store and Google Play. Private by default, pay once (or nothing), no subscriptions. Android source ships in each repo's android/ folder.
 
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,467 downloads** so far (2,241 App Store, 1,226 Google Play), 52 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,482 downloads** so far (2,250 App Store, 1,232 Google Play), 48 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 🍎 **App Store:** [Song Forge](https://apps.apple.com/us/app/id6788616929) · [RealTime AI Cam](https://apps.apple.com/us/app/id6751230739) · [RealTime Space](https://apps.apple.com/us/app/id6788646103) · [Brainforest](https://apps.apple.com/us/app/id6788301765) · [Hive Strike](https://apps.apple.com/us/app/id6808332314)<br>
 🤖 **Google Play:** [Song Forge](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) · [RealTime AI Cam](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [RealTime Space](https://play.google.com/store/apps/details?id=com.nicedreamz.realtimespace) · [Brainforest](https://play.google.com/store/apps/details?id=com.brainforest.app) · [Hive Strike](https://play.google.com/store/apps/details?id=com.nicedreamz.hivestrike)
@@ -115,18 +115,18 @@
 <a id="app-stats"></a>
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 12, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Dec 13, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,263** | 1,464 | 799 | 26 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **598** | 450 | 148 | 19 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **481** | 223 | 258 | 5 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,269** | 1,467 | 802 | 23 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **606** | 456 | 150 | 20 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **482** | 223 | 259 | 3 | – |
 | **Brainforest** | Jul 2026 | **107** | 94 | 13 | 2 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,467** | **2,241** | **1,226** | **52** | |
+| **Total** | | **3,482** | **2,250** | **1,232** | **48** | |
 
-**New iPhone downloads per week, last 8 weeks:** 41 → 56 → 47 → 81 → 59 → 42 → 56 → 52 (-4 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 44 → 51 → 62 → 77 → 48 → 41 → 63 → 48 (-15 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/de7f4de3997581ccedb2aa676ccf65219aeab9dc/assets/profile/rows/s05-rule.svg" width="100%" alt="">
