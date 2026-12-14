@@ -48,7 +48,7 @@
 
 🔍 **The detector rematch** · In a fair rematch on 150 photos, YOLOE-26 with 4,585 words lost to the app's 601-object detector: lower recall (0.15 vs 0.23), about 3x slower, and 48% of its confident labels outside the 601 were made up. The 601 detector kept its job.
 
-📱 **In the apps now** · iPhone 1.4.3 and Android 1.29 each pick the most accurate of the four levels the phone can run in time.
+📱 **In the apps now** · iPhone 1.4.4 and Android 1.30 each pick the most accurate of the four levels the phone can run in time.
 
 
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/2c2170afac8c1bb837b276d38156572ec1356b9a/assets/profile/rows/s02-levels-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/2c2170afac8c1bb837b276d38156572ec1356b9a/assets/profile/rows/s02-levels-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/2c2170afac8c1bb837b276d38156572ec1356b9a/assets/profile/rows/s02-levels.svg" width="100%" alt="RealTime AI Cam&#x27;s four model levels, judged blind out of 96. Sharp, 2.0 GB, LFM3-Omni-2B, 8-bit: 78.5. Clear, 1.1 GB, LFM3-Omni-2B, 3-bit: 75.5. Balanced, 735 MB, LFM3-Omni-2B, 2-bit: 57.5. Quick, 625 MB, Vision Narrator 0.8B: 49."></picture>
