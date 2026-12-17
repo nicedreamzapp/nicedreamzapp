@@ -2,9 +2,7 @@
 
 <div align="center">
 
-[![GitHub followers](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/github-followers-nicedreamzapp-c923c7.svg)](https://github.com/nicedreamzapp)
-[![Mentioned in Awesome Claude Code](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/badge-mentioned-in-awesome-claude-code-fc60a8-500728.svg)](https://github.com/hesreallyhim/awesome-claude-code)
-[![Stars](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/github-stars-claude-code-local-af34a8.svg)](https://github.com/nicedreamzapp/claude-code-local)
+[![GitHub followers](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/github-followers-nicedreamzapp-c923c7.svg)](https://github.com/nicedreamzapp?tab=followers)
 [![App downloads](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/app-downloads-2c2e02.svg)](#app-stats)
 [![New this week](https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/badges/app-week-20cec2.svg)](#app-stats)
 
@@ -49,8 +47,7 @@
 
 👁️ **[nemotron-omni-mlx](https://github.com/nicedreamzapp/nemotron-omni-mlx)** · NVIDIA's Nemotron Omni had no Mac runtime for its eyes and ears, so I wrote one. 23/23 parity tests against NVIDIA's own.<br>
 💧 **[lfm-tool-calls](https://github.com/nicedreamzapp/lfm-tool-calls)** · Turns every Liquid AI tool call format into standard OpenAI calls. Liquid put it in their [official cookbook](https://github.com/Liquid4All/cookbook).<br>
-🍎 **[My merged MLX pull request](https://github.com/ml-explore/mlx-lm/pull/1710)** · Meta's Muse Glimmer text model, now in Apple's mlx-lm. Thanks [@zcbenz](https://github.com/zcbenz) for the merge.<br>
-🤗 **[My open models on Hugging Face](https://huggingface.co/divinetribe)** · Quantized and fine-tuned models, ready to run on a Mac.
+🍎 **[My merged MLX pull request](https://github.com/ml-explore/mlx-lm/pull/1710)** · Meta's Muse Glimmer text model, now in Apple's mlx-lm. Thanks [@zcbenz](https://github.com/zcbenz) for the merge.
 
 **Just because I wanted to know**
 
@@ -75,7 +72,7 @@
 
 🏆 I raced my own model against Liquid AI's, judged blind on 27 photos blind users really take. Theirs won, so theirs ships. [Every number is here](https://github.com/nicedreamzapp/RealTimeAICam/tree/main/benchmarks).
 
-🔗 [App Store](https://apps.apple.com/us/app/id6751230739) · [Google Play](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [Source](https://github.com/nicedreamzapp/RealTimeAICam) · ▶ [Watch it see the world (90 sec)](https://www.youtube.com/watch?v=2BEYv-fv-gE) · 🎙️ [Episode 307](https://youtu.be/VJ0atAEWl1g?t=871) · [Vision Narrator 0.8B](https://huggingface.co/divinetribe/Vision-Narrator-0.8B-4bit-mlx)
+🔗 ▶ [Watch it see the world (90 sec)](https://www.youtube.com/watch?v=2BEYv-fv-gE) · 🎙️ [Episode 307](https://youtu.be/VJ0atAEWl1g?t=871) · [Vision Narrator 0.8B](https://huggingface.co/divinetribe/Vision-Narrator-0.8B-4bit-mlx)
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-rule.svg" width="100%" alt="">
 
