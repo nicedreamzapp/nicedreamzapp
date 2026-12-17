@@ -61,19 +61,11 @@
 🦀 **[Trinidad Head](https://github.com/nicedreamzapp/trinidad-head)** · A terminal I wrote from scratch in Rust. Glass windows, neon glow, a color for every window.<br>
 🛩️ **[Sky Tribe eVTOL](https://github.com/nicedreamzapp/sky-tribe-evtol)** · An open source single seat electric aircraft that lands on water.
 
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s-lately-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s-lately-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s-lately-r1.svg" width="100%" alt="3.8k+ GitHub stars across my 50 public repos. 91k+ Hugging Face downloads of my 34 open models."></picture>
+
 
 **Building lately** (the week of Dec 14, numbers as of Dec 14, 2026)
 
-🔨 **[beneath-the-canopy](https://github.com/nicedreamzapp/beneath-the-canopy)** · Published Beneath the Canopy, searching public NASA Amazon lidar for earthworks with a vision model.
-
-🔨 **[RealTimeAICam](https://github.com/nicedreamzapp/RealTimeAICam)** · Shipped RealTimeAICam iOS 1.4.4 with VoiceOver fixes and Android 1.30 with picture sharing and Ask about it.
-
-🔨 **[agent12](https://github.com/nicedreamzapp/agent12)** · Added a business race to agent12 with 8 local models on 36 small shop jobs, and Qwen4 FP8 to MLX won at 94.3.
-
 🔨 **[Divine-Crossing-Gen-3](https://github.com/nicedreamzapp/Divine-Crossing-Gen-3)** · Built a CAD concept for a dry herb rig that pushes air through a bed of 125 rubies before it reaches the herb.
-
-🔨 **[hive-strike](https://github.com/nicedreamzapp/hive-strike)** · Hive Strike 1.5.3 got a new game over card, a cleaner paywall and one extra bomb at the start of world 1.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s02-rule.svg" width="100%" alt="">
 
@@ -92,8 +84,6 @@
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1.svg" width="100%" alt="RealTime Space. Fly a real-physics starship through the solar system and 8,920 real stars. Song Forge. Describe a song, get a finished original up to 4 minutes long. Any style, rendered on my Macs at home, never stored. 10 free songs to start. Brainforest. 2,000+ K-4 activities, reads everything aloud, fully offline, one-time $1.99 unlock. No ads, no tracking. Built for my daughters."></picture>
 
 🐝 **Hive Strike** · One bee against sixteen worlds, sixteen bosses and seventy-five kinds of bug. Every sprite, background, scene and song made on one Mac.
-
-> 📱 **Every app, both stores.** All 5 are live on the App Store and Google Play. Private by default, pay once (or nothing), no subscriptions.
 
 
 📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,537 downloads** so far (2,279 App Store, 1,258 Google Play), 58 new on iPhone in the last week.<!--APPS-LINE:END-->
