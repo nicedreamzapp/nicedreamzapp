@@ -14,14 +14,16 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/coop.gif?v=2" width="100%" alt="A local vision model tagging every chicken in the yard, running offline on an Apple Silicon Mac">
-
 <a id="story"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-banner.svg" width="100%" alt="01. The coop. Where all of this started"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-r1.svg" width="100%" alt="Protecting the chickens needed a camera that could see at night. That needed a vision model small enough to live on a robot. That needed AI running on my own hardware instead of somebody else&#x27;s cloud."></picture>
 
-> Dozens of repos later I am somehow doing neuroscience, and every one of them still traces back to the coop.
+<img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/main/assets/coop.gif?v=2" width="100%" alt="A local vision model tagging every chicken in the yard, running offline on an Apple Silicon Mac">
 
+🌙 Protecting the chickens needed a camera that could see at night.<br>
+🤖 That needed a vision model small enough to live on a robot.<br>
+💻 That needed AI running on my own hardware instead of somebody else's cloud.
+
+Dozens of repos later I am somehow doing neuroscience, and every one of them still traces back to the coop.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s01-rule.svg" width="100%" alt="">
 
@@ -68,26 +70,29 @@
 
 <a id="camera"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-banner.svg" width="100%" alt="03. A camera that sees. RealTime AI Cam, free on iPhone and Android"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-r1.svg" width="100%" alt="RealTime AI Cam. Point your camera: it names 601 objects, reads text, measures depth with LiDAR and describes the scene. Fully offline. It found its people. Along the way it turned out to help blind people see, with no internet. Blind Android Users podcast. I was a guest on Episode 307, talking about RealTime AI Cam."></picture>
 
+<img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/3b8acdaf0353bde61e97062bdac4fad1445a65d8/assets/profile/photos/camera-strip.png" width="100%" alt="Three RealTime AI Cam screenshots: naming every part of a face, labeling a door and furniture with distance, and translating a Spanish menu to English">
+
+📷 Point your camera: it names 601 objects, reads text, measures depth with LiDAR and describes the scene. Fully offline.<br>
+🦯 Along the way it turned out to help blind people see, with no internet. I was a guest on Blind Android Users podcast, [Episode 307](https://youtu.be/VJ0atAEWl1g?t=871).<br>
 🏆 I raced my own model against Liquid AI's, judged blind on 27 photos blind users really take. Theirs won, so theirs ships. [Every number is here](https://github.com/nicedreamzapp/RealTimeAICam/tree/main/benchmarks).
 
-🔗 ▶ [Watch it see the world (90 sec)](https://www.youtube.com/watch?v=2BEYv-fv-gE) · 🎙️ [Episode 307](https://youtu.be/VJ0atAEWl1g?t=871) · [Vision Narrator 0.8B](https://huggingface.co/divinetribe/Vision-Narrator-0.8B-4bit-mlx)
+▶ [Watch it see the world (90 sec)](https://www.youtube.com/watch?v=2BEYv-fv-gE) · 🤗 [Vision Narrator 0.8B](https://huggingface.co/divinetribe/Vision-Narrator-0.8B-4bit-mlx)
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s03-rule.svg" width="100%" alt="">
 
 <a id="apps"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-banner.svg" width="100%" alt="04. The apps and real users. iPhone and Android, private by default"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-r1.svg" width="100%" alt="RealTime Space. Fly a real-physics starship through the solar system and 8,920 real stars. Song Forge. Describe a song, get a finished original up to 4 minutes long. Any style, rendered on my Macs at home, never stored. 10 free songs to start. Brainforest. 2,000+ K-4 activities, reads everything aloud, fully offline, one-time $1.99 unlock. No ads, no tracking. Built for my daughters."></picture>
 
-🐝 **Hive Strike** · One bee against sixteen worlds, sixteen bosses and seventy-five kinds of bug. Every sprite, background, scene and song made on one Mac.
+📷 **RealTime AI Cam** · The camera above. Free. [App Store](https://apps.apple.com/us/app/id6751230739) · [Google Play](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [Source](https://github.com/nicedreamzapp/RealTimeAICam)<br>
+🚀 **RealTime Space** · Fly a real-physics starship through the solar system and 8,920 real stars. [App Store](https://apps.apple.com/us/app/id6788646103) · [Google Play](https://play.google.com/store/apps/details?id=com.nicedreamz.realtimespace) · [Source](https://github.com/nicedreamzapp/RealTime-Space)<br>
+🎵 **Song Forge** · Describe a song, get a finished original up to 4 minutes long, rendered on my Macs at home and never stored. 10 free songs to start. [App Store](https://apps.apple.com/us/app/id6788616929) · [Google Play](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) · [Source](https://github.com/nicedreamzapp/song-forge)<br>
+🌳 **Brainforest** · 2,000+ K-4 activities, reads everything aloud, fully offline, one-time $1.99 unlock. Built for my daughters. [App Store](https://apps.apple.com/us/app/id6788301765) · [Google Play](https://play.google.com/store/apps/details?id=com.brainforest.app) · [Source](https://github.com/nicedreamzapp/brainforest-app)<br>
+🐝 **Hive Strike** · One bee against sixteen worlds, sixteen bosses and seventy-five kinds of bug. Every sprite, scene and song made on one Mac. [App Store](https://apps.apple.com/us/app/id6808332314) · [Google Play](https://play.google.com/store/apps/details?id=com.nicedreamz.hivestrike) · [Source](https://github.com/nicedreamzapp/hive-strike)
 
+No ads, no tracking, no subscriptions.
 
 📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,537 downloads** so far (2,279 App Store, 1,258 Google Play), 58 new on iPhone in the last week.<!--APPS-LINE:END-->
-
-🍎 **App Store:** [Song Forge](https://apps.apple.com/us/app/id6788616929) · [RealTime AI Cam](https://apps.apple.com/us/app/id6751230739) · [RealTime Space](https://apps.apple.com/us/app/id6788646103) · [Brainforest](https://apps.apple.com/us/app/id6788301765) · [Hive Strike](https://apps.apple.com/us/app/id6808332314)<br>
-🤖 **Google Play:** [Song Forge](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) · [RealTime AI Cam](https://play.google.com/store/apps/details?id=com.mattmacosko.realtimeaicam) · [RealTime Space](https://play.google.com/store/apps/details?id=com.nicedreamz.realtimespace) · [Brainforest](https://play.google.com/store/apps/details?id=com.brainforest.app) · [Hive Strike](https://play.google.com/store/apps/details?id=com.nicedreamz.hivestrike)<br>
-🧑‍💻 **Source:** [Song Forge](https://github.com/nicedreamzapp/song-forge) · [RealTime AI Cam](https://github.com/nicedreamzapp/RealTimeAICam) · [RealTime Space](https://github.com/nicedreamzapp/RealTime-Space) · [Brainforest](https://github.com/nicedreamzapp/brainforest-app) · [Hive Strike](https://github.com/nicedreamzapp/hive-strike)
 
 <a id="app-stats"></a>
 
@@ -111,16 +116,11 @@
 <a id="long-arc"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s05-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s05-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s05-banner.svg" width="100%" alt="05. Where it&#x27;s going. A robot that grows food"></picture>
 
-> 🌱 **Here's where all of this is headed.** You hand a robot a bag of seeds, show it where the hose is, and a few months later there are vegetables on the table.
+<p align="center"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/3b8acdaf0353bde61e97062bdac4fad1445a65d8/assets/profile/photos/robot-frame.jpg" width="420" alt="The Cemani robot's aluminum frame on four independently steered wheels"></p>
 
-☀️ **No grid, no cloud** · It charges from the sun and its whole brain lives inside it, so it keeps working where there's no internet at all.
-
-**RealTime AI Cam is the eyes** · Sees and names what's around it, fully offline.
-
-**Claude Code Local is the brain** · The brain without a cloud.
-
-**The Cemani robot is the first body** · A 1 kW farm robot you text from your phone. It pulls a cart of firewood.
-
+🌱 You hand a robot a bag of seeds, show it where the hose is, and a few months later there are vegetables on the table.<br>
+☀️ It charges from the sun and its whole brain lives inside it, so it keeps working where there's no internet at all.<br>
+👁️ RealTime AI Cam is the eyes. 🧠 Claude Code Local is the brain. 🦾 The Cemani robot is the first body, a 1 kW farm robot you text from your phone.
 
 🔗 [Cemani Homestead Robot](https://github.com/nicedreamzapp/CemaniHomesteadRobot) · ▶ [53-second demo](https://youtu.be/NWnGvvdvRik) · [VisionBuilder](https://github.com/nicedreamzapp/VisionBuilder), train the robot's eyes from your phone · [Heat N Clean Glass Oven](https://github.com/nicedreamzapp/Heat-N-Clean-Glass-Oven) · [AirGap](https://nicedreamzwholesale.com/airgap/), the whole stack with the wifi off
 
@@ -128,9 +128,10 @@
 
 <a id="open-to-work"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-banner.svg" width="100%" alt="06. Reach me. Open to work: on-device and local AI"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-r1.svg" width="100%" alt="matt@ineedhemp.com. Looking for a role building on-device / local AI. Case studies. Case studies of nine of these projects, with the bugs and the measured numbers. HQ: the AI system that runs my shop. Orders from checkout to the door, four-second shipping labels, support drafts I approve."></picture>
 
-📬 **[matt@ineedhemp.com](mailto:matt@ineedhemp.com)** · 📚 **[Case studies](https://nicedreamzwholesale.com/software/case-studies/)** · 🏪 [How my shop runs](https://github.com/nicedreamzapp/how-my-shop-runs) · 🛒 [Divine Tribe](https://ineedhemp.com), vaporizer hardware since 2013 · [LinkedIn](https://www.linkedin.com/in/matt-macosko-34708235/)
+Looking for a role building on-device and local AI.
+
+📬 **[matt@ineedhemp.com](mailto:matt@ineedhemp.com)** · 📚 **[Case studies](https://nicedreamzwholesale.com/software/case-studies/)**, nine projects with the bugs and the measured numbers · 🏪 [How my shop runs](https://github.com/nicedreamzapp/how-my-shop-runs), orders from checkout to the door · 🛒 [Divine Tribe](https://ineedhemp.com), vaporizer hardware since 2013 · [LinkedIn](https://www.linkedin.com/in/matt-macosko-34708235/)
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s06-rule.svg" width="100%" alt="">
 
