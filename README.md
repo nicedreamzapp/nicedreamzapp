@@ -8,7 +8,7 @@
 
 <!-- live-stats:start -->
 
-⭐ **3,912** stars across all my GitHub repos ([github.com/nicedreamzapp](https://github.com/nicedreamzapp)) · ⬇️ **105,787** downloads across all my Hugging Face models ([huggingface.co/divinetribe](https://huggingface.co/divinetribe))
+⭐ **3,929** stars across all my GitHub repos ([github.com/nicedreamzapp](https://github.com/nicedreamzapp)) · ⬇️ **108,004** downloads across all my Hugging Face models ([huggingface.co/divinetribe](https://huggingface.co/divinetribe))
 
 <!-- live-stats:end -->
 
