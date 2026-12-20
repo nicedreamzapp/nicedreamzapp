@@ -32,7 +32,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 **Run AI on your own machine**
 
-🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,600+ stars, 663 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
+🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,700+ stars, 663 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
 🛟 **[claude-failover](https://github.com/nicedreamzapp/claude-failover)** · Claude down or out of usage? One command and your scripts keep running on a local model.<br>
 🗣️ **[NarrateClaude](https://github.com/nicedreamzapp/NarrateClaude)** · Talk to your computer and it talks back in your own cloned voice. Works on a plane.<br>
 📲 **[claude-screen-to-phone](https://github.com/nicedreamzapp/claude-screen-to-phone)** · Run Claude Code from your iPhone over iMessage and get screenshots back.<br>
