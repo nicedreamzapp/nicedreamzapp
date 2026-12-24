@@ -62,9 +62,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 
 
-**Building lately** (the week of Dec 14, numbers as of Dec 14, 2026)
 
-🔨 **[Divine-Crossing-Gen-3](https://github.com/nicedreamzapp/Divine-Crossing-Gen-3)** · Built a CAD concept for a dry herb rig that pushes air through a bed of 125 rubies before it reaches the herb.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s02-rule.svg" width="100%" alt="">
 
