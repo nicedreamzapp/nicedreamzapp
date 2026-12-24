@@ -32,7 +32,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 **Run AI on your own machine**
 
-🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,700+ stars, 662 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
+🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,700+ stars, 661 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
 🛟 **[claude-failover](https://github.com/nicedreamzapp/claude-failover)** · Claude down or out of usage? One command and your scripts keep running on a local model.<br>
 🗣️ **[NarrateClaude](https://github.com/nicedreamzapp/NarrateClaude)** · Talk to your computer and it talks back in your own cloned voice. Works on a plane.<br>
 📲 **[claude-screen-to-phone](https://github.com/nicedreamzapp/claude-screen-to-phone)** · Run Claude Code from your iPhone over iMessage and get screenshots back.<br>
@@ -90,23 +90,23 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 No ads, no tracking, no subscriptions.
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,617 downloads** so far (2,305 App Store, 1,312 Google Play), 26 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,629 downloads** so far (2,310 App Store, 1,319 Google Play), 27 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 <a id="app-stats"></a>
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 23, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Dec 24, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,344** | 1,495 | 849 | 15 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **639** | 476 | 163 | 7 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **499** | 225 | 274 | 1 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,351** | 1,497 | 854 | 15 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **641** | 478 | 163 | 7 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **502** | 226 | 276 | 2 | – |
 | **Brainforest** | Jul 2026 | **117** | 99 | 18 | 3 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,617** | **2,305** | **1,312** | **26** | |
+| **Total** | | **3,629** | **2,310** | **1,319** | **27** | |
 
-**New iPhone downloads per week, last 8 weeks:** 51 → 69 → 69 → 44 → 51 → 54 → 58 → 26 (-32 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 56 → 65 → 67 → 48 → 55 → 47 → 58 → 27 (-31 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-rule.svg" width="100%" alt="">
