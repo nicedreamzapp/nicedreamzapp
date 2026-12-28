@@ -90,7 +90,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 No ads, no tracking, no subscriptions.
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,650 downloads** so far (2,319 App Store, 1,331 Google Play), 23 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,662 downloads** so far (2,328 App Store, 1,334 Google Play), 32 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 <a id="app-stats"></a>
 
@@ -99,14 +99,14 @@ No ads, no tracking, no subscriptions.
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,365** | 1,501 | 864 | 11 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **645** | 480 | 165 | 5 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **505** | 229 | 276 | 5 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,370** | 1,503 | 867 | 13 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **650** | 485 | 165 | 10 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **507** | 231 | 276 | 7 | – |
 | **Brainforest** | Jul 2026 | **117** | 99 | 18 | 2 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,650** | **2,319** | **1,331** | **23** | |
+| **Total** | | **3,662** | **2,328** | **1,334** | **32** | |
 
-**New iPhone downloads per week, last 8 weeks:** 62 → 77 → 48 → 41 → 63 → 48 → 46 → 23 (-23 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 62 → 77 → 48 → 41 → 63 → 48 → 46 → 32 (-14 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-rule.svg" width="100%" alt="">
