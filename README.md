@@ -90,23 +90,23 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 No ads, no tracking, no subscriptions.
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,673 downloads** so far (2,333 App Store, 1,340 Google Play), 35 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,678 downloads** so far (2,333 App Store, 1,345 Google Play), 35 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 <a id="app-stats"></a>
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 28, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Dec 29, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,377** | 1,505 | 872 | 15 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **654** | 488 | 166 | 12 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **507** | 231 | 276 | 6 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,379** | 1,505 | 874 | 15 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **656** | 488 | 168 | 12 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **508** | 231 | 277 | 6 | – |
 | **Brainforest** | Jul 2026 | **117** | 99 | 18 | 2 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,673** | **2,333** | **1,340** | **35** | |
+| **Total** | | **3,678** | **2,333** | **1,345** | **35** | |
 
-**New iPhone downloads per week, last 8 weeks:** 68 → 66 → 50 → 49 → 52 → 55 → 38 → 35 (-3 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 71 → 65 → 46 → 52 → 50 → 61 → 26 → 35 (+9 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-rule.svg" width="100%" alt="">
