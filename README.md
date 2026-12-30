@@ -32,7 +32,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 **Run AI on your own machine**
 
-🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,700+ stars, 660 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
+🧠 **[Claude Code Local](https://github.com/nicedreamzapp/claude-code-local)** · ⭐ **<!--CCL:START-->3,700+ stars, 661 forks<!--CCL:END-->**. Hit your Claude limit? Type exit and keep coding on a model running on your own Mac, Linux or Windows box. Featured in [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code).<br>
 🛟 **[claude-failover](https://github.com/nicedreamzapp/claude-failover)** · Claude down or out of usage? One command and your scripts keep running on a local model.<br>
 🗣️ **[NarrateClaude](https://github.com/nicedreamzapp/NarrateClaude)** · Talk to your computer and it talks back in your own cloned voice. Works on a plane.<br>
 📲 **[claude-screen-to-phone](https://github.com/nicedreamzapp/claude-screen-to-phone)** · Run Claude Code from your iPhone over iMessage and get screenshots back.<br>
@@ -90,7 +90,7 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 No ads, no tracking, no subscriptions.
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,678 downloads** so far (2,333 App Store, 1,345 Google Play), 35 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,683 downloads** so far (2,338 App Store, 1,345 Google Play), 40 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 <a id="app-stats"></a>
 
@@ -99,14 +99,14 @@ No ads, no tracking, no subscriptions.
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,379** | 1,505 | 874 | 15 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **656** | 488 | 168 | 12 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **508** | 231 | 277 | 6 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,380** | 1,506 | 874 | 16 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **658** | 490 | 168 | 14 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **510** | 233 | 277 | 8 | – |
 | **Brainforest** | Jul 2026 | **117** | 99 | 18 | 2 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,678** | **2,333** | **1,345** | **35** | |
+| **Total** | | **3,683** | **2,338** | **1,345** | **40** | |
 
-**New iPhone downloads per week, last 8 weeks:** 71 → 65 → 46 → 52 → 50 → 61 → 26 → 35 (+9 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 71 → 65 → 46 → 52 → 50 → 61 → 26 → 40 (+14 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-rule.svg" width="100%" alt="">
