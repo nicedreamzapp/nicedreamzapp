@@ -90,23 +90,23 @@ Dozens of repos later I am somehow doing neuroscience, and every one of them sti
 
 No ads, no tracking, no subscriptions.
 
-📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **3,703 downloads** so far (2,350 App Store, 1,353 Google Play), 40 new on iPhone in the last week.<!--APPS-LINE:END-->
+📱 <!--APPS-LINE:START-->5 apps on the App Store and Google Play, **2,047 downloads** so far (688 App Store, 1,359 Google Play), 38 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 <a id="app-stats"></a>
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 31, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Jan 1, 2027** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,392** | 1,513 | 879 | 16 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **663** | 492 | 171 | 14 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **513** | 236 | 277 | 10 | – |
-| **Brainforest** | Jul 2026 | **117** | 99 | 18 | 0 | ★ 5.0 (1) |
-| **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,703** | **2,350** | **1,353** | **40** | |
+| **RealTime AI Cam** | Aug 2025 | **1,572** | 688 | 884 | 17 | ★ 4.8 (5) |
+| **Song Forge** | Jul 2026 | **277** | 0 | 277 | 8 | – |
+| **RealTime Space** | Jul 2026 | **172** | 0 | 172 | 13 | ★ 4.2 (5) |
+| **Brainforest** | Jul 2026 | **18** | 0 | 18 | 0 | ★ 5.0 (1) |
+| **Hive Strike** | Sep 2026 | **8** | 0 | 8 | 0 | – |
+| **Total** | | **2,047** | **688** | **1,359** | **38** | |
 
-**New iPhone downloads per week, last 8 weeks:** 65 → 67 → 48 → 55 → 47 → 58 → 27 → 40 (+13 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 72 → 67 → 40 → 54 → 52 → 54 → 29 → 38 (+9 vs the week before).
 <!--APP-STATS:END-->
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nicedreamzapp/726b927db7aedafa79da8b44b0c18923625e8eb3/assets/profile/rows/s04-rule.svg" width="100%" alt="">
